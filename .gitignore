@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+data/
+models/*.task
+report_assets/
+.env
+.streamlit/secrets.toml
+.pytest_cache/
+*.log
