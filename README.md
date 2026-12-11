@@ -12,7 +12,19 @@ A web-based virtual fitness coach built with **Streamlit**, **WebRTC (`streamlit
   - **Bicep Curls**: Dual-arm/single-arm curl tracking with elbow-swing and incomplete-curl alerts.
 - **AI Coaching & Voice Feedback**: Generates personalised live cues and session summaries using Google Gemini, OpenAI, Groq, or an OpenAI-compatible endpoint (with a built-in rule-based coach fallback when no API key is set) and converts feedback to speech using `gTTS`.
 
-## Quick Start (Local)
+## Quick Start (VS Code & Local)
+
+1. Open the folder `c:\Users\websi\Desktop\AntiGravity\Gym` in **VS Code** (`File -> Open Folder...`).
+2. Run the app using any one of these methods:
+   - **Press `F5`** (Run and Debug -> `Run AI Gym Trainer (Streamlit)`).
+   - Or open `run.py` and click the **Run Python File (`▶`)** button in the top-right.
+   - Or open the VS Code terminal (``Ctrl + ` ``) and run:
+     ```powershell
+     python run.py
+     ```
+   - Or double-click `start_app.bat` in Windows Explorer.
+
+If running manually without `run.py`:
 
 ```bash
 python -m venv .venv
